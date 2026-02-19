@@ -1,0 +1,13 @@
+### GET request to example server
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Misa Amane",
+  "email": "misa@gmail.com",
+  "address":"134 Shinjuku Japan",
+  "dateOfBirth":"1999-09-22",
+  "registeredDate":"2024-01-01"
+}
+
+###

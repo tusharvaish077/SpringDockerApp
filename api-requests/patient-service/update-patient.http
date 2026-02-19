@@ -1,0 +1,13 @@
+### Put request to update existing patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174001
+Content-Type: application/json
+
+{
+  "name": "John Deshpandey",
+  "email": "lokendra@gmail.com",
+  "address":"123 main street",
+  "dateOfBirth":"1989-09-09",
+  "registeredDate":"2024-01-26"
+}
+
+###
